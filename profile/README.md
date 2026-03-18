@@ -1,0 +1,20 @@
+# Prolific
+
+Prolific connects researchers and developers with a global pool of vetted human participants. Using the Prolific API, you can recruit participants in minutes to power workflows that require real human input, including:
+  - Post-training
+  - Preference collection
+  - Model evaluations
+  - Red-teaming
+  - UX research
+  - and other human-in-the-loop tasks.
+
+This GitHub organization contains open-source repositories, examples, and developer tools to help you integrate with and build on top of Prolific.
+
+### Get started 
+- 📚 **Documentation:** https://docs.prolific.com/
+- 🌐 **Learn more:** https://www.prolific.com/
+
+### Featured repos
+- **[CLI](https://github.com/prolific-oss/cli):** Command-line tools for interacting with the Prolific API.
+- **[Prolific AI Task Builder: Getting Started](https://github.com/prolific-oss/prolific-ai-task-builder-getting-started):** A streamlined workflow for collecting pairwise human preference data at scale for preference tuning and AI alignment research.
+  
