@@ -16,5 +16,6 @@ This GitHub organization contains open-source repositories, examples, and develo
 
 ### Featured repos
 - **[CLI](https://github.com/prolific-oss/cli):** Command-line tools for interacting with the Prolific API.
+- **[Post-Training with Prolific](https://github.com/prolific-oss/hitl-llm-post-training):** About End-to-end HITL post-training pipeline using Prolific for human data collection: SFT and DPO with real participant feedback.
 - **[Prolific AI Task Builder: Getting Started](https://github.com/prolific-oss/prolific-ai-task-builder-getting-started):** A streamlined workflow for collecting pairwise human preference data at scale for preference tuning and AI alignment research.
   
