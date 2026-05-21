@@ -17,8 +17,18 @@ This GitHub organization contains open-source repositories, examples, and develo
 - 📚 **Documentation:** https://docs.prolific.com/
 - 🌐 **Learn more:** https://www.prolific.com/
 
-### Featured repos
+## Featured repos
 - **[CLI](https://github.com/prolific-oss/cli):** Command-line tools for interacting with the Prolific API.
+
+#### Getting started with Prolific
+- **[Prolific Survey](https://github.com/prolific-oss/prolific-survey-getting-started):** A Python getting-started example showing how to use the Prolific API to launch a survey and collect high-quality human participant data for AI, research, and more.
+- **[Prolific AI Task Builder](https://github.com/prolific-oss/prolific-ai-task-builder-getting-started):** A streamlined workflow for collecting pairwise human preference data at scale for preference tuning and AI alignment research.
+- **[Prolific External Study Link](https://github.com/prolific-oss/prolific-external-study-link-getting-started):** A minimal, end-to-end example showing how to create and run a Prolific study that links participants to an external survey or application.
+- **[Prolific Secured External URL](https://github.com/prolific-oss/prolific-secure-links-demo):** Minimal Python/Flask demo for running a Prolific study with full Secured External URL JWT verification. Deploys to Vercel and includes a live results dashboard. 
+
+#### Use cases
 - **[Post-Training with Prolific](https://github.com/prolific-oss/hitl-llm-post-training):** End-to-end HITL post-training pipeline using Prolific for human data collection: SFT and DPO with real participant feedback.
-- **[Prolific AI Task Builder: Getting Started](https://github.com/prolific-oss/prolific-ai-task-builder-getting-started):** A streamlined workflow for collecting pairwise human preference data at scale for preference tuning and AI alignment research.
-  
+- **[RLHF Data Collection Pipeline](https://github.com/prolific-oss/rlhf_data_collection_pipeline_aitb):** Example for building, managing, and scaling preference data collection for AI using Prolific's AI Task Builder
+
+#### Research
+- **[The Missing Red Line: How Commercial Pressure Erodes AI Safety Boundaries](https://github.com/prolific-oss/commercial-pressure-evals):** Home for commercial pressure evaluations and the paper "The Missing Red Line".
