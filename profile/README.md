@@ -18,7 +18,8 @@ This GitHub organization contains open-source repositories, examples, and develo
 - 🌐 **Learn more:** https://www.prolific.com/
 
 ## Featured repos
-- **[CLI](https://github.com/prolific-oss/cli):** Command-line tools for interacting with the Prolific API.
+- **[Prolific's CLI](https://github.com/prolific-oss/cli):** Command-line tools for interacting with the Prolific API.
+- **[Prolific's MCP](https://github.com/prolific-oss/prolific-mcp):** A Model Context Protocol server bridging LLM agents to the Prolific public API.
 
 #### Getting started with Prolific
 - **[Prolific Survey](https://github.com/prolific-oss/prolific-survey-getting-started):** A Python getting-started example showing how to use the Prolific API to launch a survey and collect high-quality human participant data for AI, research, and more.
@@ -29,6 +30,11 @@ This GitHub organization contains open-source repositories, examples, and develo
 #### Use cases
 - **[Post-Training with Prolific](https://github.com/prolific-oss/hitl-llm-post-training):** End-to-end HITL post-training pipeline using Prolific for human data collection: SFT and DPO with real participant feedback.
 - **[RLHF Data Collection Pipeline](https://github.com/prolific-oss/rlhf_data_collection_pipeline_aitb):** Example for building, managing, and scaling preference data collection for AI using Prolific's AI Task Builder
+
+#### AI Task Builder for Collection purposes
+- **[Prolific Smart Glasses POV Video Collection](https://github.com/prolific-oss/prolific-smart-glasses-pov-video-collection):** A practical guide and toolkit for running Prolific studies that collect first-person POV videos using smart glasses.
+- **[Image Collection](https://github.com/prolific-oss/AI-Task-Builder-Image-Collection):** This repo will show you how to use Prolific to collect images within seconds.
+- **[Free Text Collection](https://github.com/prolific-oss/AI-Task-Builder-Free-Text-Collection):** This repo will show you how to use Prolific to collect free text within seconds.
 
 #### Research
 - **[The Missing Red Line: How Commercial Pressure Erodes AI Safety Boundaries](https://github.com/prolific-oss/commercial-pressure-evals):** Home for commercial pressure evaluations and the paper "The Missing Red Line".
